@@ -4,7 +4,7 @@
 
 **AI/ML Engineer · RAG, LLM agents, computer vision · Python**
 
-AI/ML Engineering Intern at **Mindverse**, Berlin · M.Sc. Artificial Intelligence, BTU Cottbus-Senftenberg
+AI/ML Engineering Intern at **Mindverse**,  · M.Sc. Artificial Intelligence, BTU Cottbus-Senftenberg
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sreyathota5-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreyathota5/)
 [![Email](https://img.shields.io/badge/Email-sreyathota.5@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sreyathota.5@gmail.com)
@@ -16,7 +16,7 @@ AI/ML Engineering Intern at **Mindverse**, Berlin · M.Sc. Artificial Intelligen
 |---|---|
 | **Looking for** | Working student (Werkstudent) or internship in AI/ML, LLM engineering, Python or automation |
 | **Available** | Immediately · 20 h/week during the semester, full-time in semester breaks |
-| **Location** | Berlin · open to remote, hybrid or relocating anywhere in Germany |
+| **Location** | Germany · open to remote, hybrid or relocating anywhere in Germany |
 | **Experience** | ~2 years industry ML at Nav Tech Electronics + current RAG work at Mindverse |
 
 ---
