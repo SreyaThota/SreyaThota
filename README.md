@@ -4,7 +4,7 @@
 
 **AI/ML Engineer · RAG, LLM agents, computer vision · Python**
 
-AI/ML Engineering Intern at **Mindverse**,  · M.Sc. Artificial Intelligence, BTU Cottbus-Senftenberg
+AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU Cottbus-Senftenberg
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sreyathota5-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreyathota5/)
 [![Email](https://img.shields.io/badge/Email-sreyathota.5@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sreyathota.5@gmail.com)
@@ -16,7 +16,10 @@ AI/ML Engineering Intern at **Mindverse**,  · M.Sc. Artificial Intelligence, BT
 |---|---|
 | **Looking for** | Working student (Werkstudent) or internship in AI/ML, LLM engineering, Python or automation |
 | **Available** | Immediately · 20 h/week during the semester, full-time in semester breaks |
-| **Location** | Germany · open to remote, hybrid or relocating anywhere in Germany |
+| **Location** | Cottbus / Berlin, Germany · open to remote, hybrid, or relocating to any city in Germany |
+| **Graduation** | M.Sc. Artificial Intelligence, expected April 2028 |
+| **Work eligibility** | Student visa: up to 140 full or 280 half working days per year (Werkstudent / internship) |
+| **Languages** | English (fluent) · German: actively learning, beginner level (A1), working towards B1 |
 | **Experience** | ~2 years industry ML at Nav Tech Electronics + current RAG work at Mindverse |
 
 ---
@@ -28,7 +31,7 @@ AI/ML Engineering Intern at **Mindverse**,  · M.Sc. Artificial Intelligence, BT
 | **[Pipeline Medic](https://github.com/SreyaThota/pipeline-medic)**<br>LLM agent | Diagnoses failed CI/CD runs from real GitHub Actions logs and proposes a fix action that a human approves | LangGraph · MCP · RAG · FastAPI · Ollama | Recall@1 **0.413 vs 0.217** baseline on real open-source CI logs |
 | **[Campus Knowledge Assistant](https://github.com/SreyaThota/campus-knowledge-assistant)**<br>RAG | Answers questions on university regulations with page citations; a PyTorch gate refuses off-topic questions before the LLM is called | FastAPI · ChromaDB · PyTorch · Streamlit | Gate benchmarked against 4 baselines on 5,500 held-out queries · 37 tests |
 | **[TactileSense AI](https://github.com/SreyaThota/tactile-sense-ai)**<br>Computer vision | Classifies real GelSight Mini tactile-sensor images (153,600 frames) | OpenCV · PyTorch CNN · HOG + SVM | **17%** from one touch (chance 10%), **32–36%** from 32 touches; split by physical object |
-| **[AI Website Accessibility Auditor](https://github.com/SreyaThota/ai-website-accessibility-auditor)**<br>Automation | Audits web pages against WCAG 2.1 AA: DOM rules, colour contrast, touch-target size | Playwright · FastAPI · Streamlit | 42 tests · CI · Docker |
+| **[Website Accessibility Auditor](https://github.com/SreyaThota/ai-website-accessibility-auditor)**<br>Automation | Rule-based audit of web pages against WCAG 2.1 AA: DOM rules, colour contrast, touch-target size (optional vision model for alt text) | Playwright · FastAPI · Streamlit | 42 tests · CI · Docker |
 | **[ExecContract](https://github.com/SreyaThota/execcontract)**<br>C++ / Linux | Checks that a service launcher starts a process with the right file descriptors, umask and limits | C++17 · GoogleTest · pytest | 200 tests · ASan/UBSan · CI |
 
 <details>
