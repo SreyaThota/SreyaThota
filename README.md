@@ -16,7 +16,7 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 |---|---|
 | **Looking for** | Working student (Werkstudent) or internship in AI/ML, LLM engineering, Python or automation |
 | **Available** | Immediately · 20 h/week during the semester, full-time in semester breaks |
-| **Location** | Cottbus / Berlin, Germany · open to remote, hybrid, or relocating to any city in Germany |
+| **Location** | Germany · open to remote, hybrid, or relocating to any city in Germany |
 | **Graduation** | M.Sc. Artificial Intelligence, expected April 2028 |
 | **Work eligibility** | Student visa: up to 140 full or 280 half working days per year (Werkstudent / internship) |
 | **Languages** | English (fluent) · German: actively learning, beginner level (A1), working towards B1 |
