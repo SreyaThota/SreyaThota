@@ -8,7 +8,7 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sreyathota5-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sreyathota5/)
 [![Email](https://img.shields.io/badge/Email-sreyathota.5@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sreyathota.5@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-website-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://loopless-site.sreyathota.workers.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-website-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://sreya-thota.sreyathota.workers.dev)
 
 </div>
 
