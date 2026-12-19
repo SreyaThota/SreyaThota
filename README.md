@@ -56,7 +56,7 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 
 ## Experience
 
-**Mindverse, Berlin** · AI/ML Engineering Intern · Nov 2026 – present
+**Mindverse, Berlin** · AI/ML Engineering Intern · Present
 - RAG over company documents: OCR, embeddings, Pinecone vector search, token budgeting, Langfuse tracing
 
 **Nav Tech Electronics, Hyderabad** · Associate Engineer – Software (Jul 2024 – Nov 2025) · ML Engineer Intern (Jan – Jun 2024)
@@ -70,7 +70,7 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 
 | | |
 |---|---|
-| **ML & LLMs** | PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenCV · YOLOv8 · LoRA fine-tuning |
+| **ML & LLMs** | PyTorch · TensorFlow · scikit-learn · Hugging Face · OpenCV · YOLOv8 |
 | **RAG & agents** | LangGraph · MCP · ChromaDB · Pinecone · Langfuse · Ollama · retrieval evaluation (Recall@k, MRR) |
 | **Backend & tools** | Python · FastAPI · Flask · Streamlit · SQL · pandas · Java · C++ |
 | **Engineering** | Docker · GitHub Actions · Jenkins · pytest · Git · Linux |
