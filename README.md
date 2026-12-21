@@ -16,7 +16,7 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 |---|---|
 | **Looking for** | Working student (Werkstudent) or internship in AI/ML, LLM engineering, Python or automation |
 | **Available** | From January 2027 · 20 h/week during the semester, full-time in semester breaks |
-| **Location** | Germany · open to remote, hybrid, or relocating to Berlin |
+| **Location** | Based in Berlin · open to remote, hybrid, or relocating anywhere in Germany |
 | **Graduation** | M.Sc. Artificial Intelligence, expected April 2028 |
 | **Work eligibility** | Student visa: up to 140 full or 280 half working days per year (Werkstudent / internship) |
 | **Languages** | English (fluent) · German: actively learning, beginner level (A1), working towards B1 |
@@ -33,6 +33,8 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 | **[TactileSense AI](https://github.com/SreyaThota/tactile-sense-ai)**<br>Computer vision | Classifies real GelSight Mini tactile-sensor images (153,600 frames) | OpenCV · PyTorch CNN · HOG + SVM | **17%** from one touch (chance 10%), **32–36%** from 32 touches; split by physical object |
 | **[Website Accessibility Auditor](https://github.com/SreyaThota/ai-website-accessibility-auditor)**<br>Automation | Rule-based audit of web pages against WCAG 2.1 AA: DOM rules, colour contrast, touch-target size (optional vision model for alt text) | Playwright · FastAPI · Streamlit | 42 tests · CI · Docker |
 | **[ExecContract](https://github.com/SreyaThota/execcontract)**<br>C++ / Linux | Checks that a service launcher starts a process with the right file descriptors, umask and limits | C++17 · GoogleTest · pytest | 200 tests · ASan/UBSan · CI |
+| **[NoCap](https://github.com/SreyaThota/nocap)**<br>E-invoices | Validates German e-invoices (XRechnung, ZUGFeRD) against the official KoSIT rules and explains errors in plain German or English | Python · Docker · KoSIT validator | In development: terminal check works; explanations tested with a fake model only |
+| **[ClauseLens](https://github.com/SreyaThota/clauselens)**<br>Contract extraction | Extracts 8 commercial terms from supplier contracts, checks each against its source page, and flags uncertain extractions for human review | FastAPI · Next.js · TypeScript · RapidFuzz | 86.8% accuracy and 100% grounding on 18 synthetic contracts (144 fields) |
 
 <details>
 <summary><b>More projects</b></summary>
