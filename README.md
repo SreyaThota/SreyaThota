@@ -42,7 +42,6 @@ AI/ML Engineering Intern at **Mindverse** · M.Sc. Artificial Intelligence, BTU 
 
 | Project | Type | Summary |
 |---|---|---|
-| [Alzheimer's MRI classification](https://github.com/SreyaThota/alzheimers-mri-detection) | Deep learning | CNN for four dementia stages from brain MRI, rebuilt with held-out evaluation and Grad-CAM |
 | [Breadcrumb](https://github.com/SreyaThota/breadcrumb) | Desktop tool | Local-first Windows app that shows where you left off in your work |
 | [HydraBuddy](https://github.com/SreyaThota/HydraBuddy) | Desktop tool | Offline Windows break reminder (water, eyes, movement) in Python/Tkinter |
 | [ABS AI](https://github.com/SreyaThota/ABS) | Hackathon · Top 5 | Lecture notes to summaries, quizzes and career insights. My part: CI/CD and Google Cloud deployment |
